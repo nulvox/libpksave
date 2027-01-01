@@ -5,10 +5,10 @@
 # Builds frontend-nds → /src/bin/pksave-nds.nds
 # Compile-time flags: -DPKSAVE_GEN4 -DPKSAVE_GEN5
 #
-# BlocksDS Docker image: https://github.com/blocksds/sdk
+# BlocksDS Docker image: https://hub.docker.com/r/skylyrac/blocksds
 
 # hadolint ignore=DL3007
-FROM ghcr.io/blocksds/sdk:latest
+FROM docker.io/skylyrac/blocksds:slim-v2.1.0
 
 WORKDIR /src
 

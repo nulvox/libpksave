@@ -36,7 +36,7 @@ Each Docker image is built on first use and cached afterwards.
 - **`docker/gba`** — `devkitpro/devkitarm:latest` + butano 18.5.0.
   Compile flags: `-DPKSAVE_GEN3`. The C++ frontend compiles libpksave's C
   sources into the Butano build and accesses them through a small bridge.
-- **`docker/nds`** — `ghcr.io/blocksds/sdk:latest`.
+- **`docker/nds`** — `docker.io/skylyrac/blocksds:slim-v2.1.0`.
   Compile flags: `-DPKSAVE_GEN4 -DPKSAVE_GEN5`.
 
 All containers volume-mount the repo root at `/src`. Output goes to
